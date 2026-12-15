@@ -1,0 +1,10 @@
+config load "/work/saddam/saddam.ioc"
+project toolchain STM32CubeIDE
+
+SetStructure Advanced
+
+project setCustomFWPath "/root/STM32Cube/Repository/STM32Cube_FW_F4_V1.28.0"
+
+project generate 
+
+exit wait

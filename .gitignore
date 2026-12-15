@@ -1,0 +1,23 @@
+# STM32CubeIDE / GCC Derleme Dosyalari
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.launch
+
+# LabVIEW Gecici ve Derleme Dosyalari
+builds/
+*.lvlps
+*.aliases
+
+# Sistem Dosyalari
+.DS_Store
+Thumbs.db
